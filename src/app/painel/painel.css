@@ -1,0 +1,38 @@
+.temperatura{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+}
+
+button{
+    width: 80px;
+    height: 40px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.botoes{
+    display: flex;
+    gap: 12px;
+    margin: 16px 0;
+}
+
+.aumentar-temperatura button {
+  background-color: #ff3720;
+  color: white;
+}
+
+.aumentar-temperatura button:hover {
+  background-color: #c0392b;
+}
+
+.diminuir-temperatura button {
+  background-color: #228cd3;
+  color: white;
+}
+
+.diminuir-temperatura button:hover {
+  background-color: #2474a8;
+}

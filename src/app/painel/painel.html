@@ -1,0 +1,14 @@
+<div class="temperatura">
+    <div class="temperatura-atual">
+        {{ temperatura() }}°C
+    </div>
+    <div class="botoes">
+        <div class="diminuir-temperatura">
+            <button (click)="esfriar()">Esfriar</button>
+        </div>
+        <div class="aumentar-temperatura">
+            <button (click)="aquecer()">Aquecer</button>
+        </div>
+    </div>
+    <app-alarme [temperatura]="temperatura()" />
+</div>
